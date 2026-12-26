@@ -71,6 +71,11 @@ export default defineBranding({
     },
     // wir.social uses the framework default footer order.
   },
+  theme: {
+    colorScheme: 'light dark',
+    // The e-mails stay light.
+    emailColorScheme: 'light',
+  },
   logos: {
     headerPath: 'assets/logo-horizontal.svg',
     headerMobilePath: 'assets/logo-horizontal.svg',
@@ -78,8 +83,19 @@ export default defineBranding({
     welcomePath: 'assets/logo-squared.svg',
     logoutPath: 'assets/logo-squared.svg',
     passwordResetPath: 'assets/logo-squared.svg',
+    // The dark theme: the lettering in the text colour of the dark theme, the earth as it is.
+    light: {},
+    dark: {
+      headerPath: 'assets/logo-horizontal-dark.svg',
+      headerMobilePath: 'assets/logo-horizontal-dark.svg',
+      signupPath: 'assets/logo-squared-dark.svg',
+      welcomePath: 'assets/logo-squared-dark.svg',
+      logoutPath: 'assets/logo-squared-dark.svg',
+      passwordResetPath: 'assets/logo-squared-dark.svg',
+    },
   },
   assets: {
+    tokens: 'assets/css/tokens.css',
     css: [],
     html,
     favicon: 'assets/favicon.ico',
